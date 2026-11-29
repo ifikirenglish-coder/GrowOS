@@ -312,3 +312,14 @@ All 4 Clarity API calls to `www.clarity.ms:443` were rejected by the outbound pr
 - Reason: "no rule or network setting allows this host" for www.clarity.ms
 - This is a network policy restriction in the cloud execution environment
 - Action needed: Whitelist www.clarity.ms in the session's network policy
+
+## 2026-11-29 Sunday — API Blocked
+
+**Error:** Proxy 403 —  is not allowed by the session's network policy.
+
+**All 4 Clarity API calls failed.** No data collected.
+
+**Action needed:** The session's network policy must be updated to allow outbound HTTPS to . This is configured at https://code.claude.com/docs/en/claude-code-on-the-web when creating the environment.
+
+**Sheet write:** Skipped (no data).
+**CSV append:** Skipped (no data).
