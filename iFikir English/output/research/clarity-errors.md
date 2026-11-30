@@ -323,3 +323,19 @@ All 4 Clarity API calls to `www.clarity.ms:443` were rejected by the outbound pr
 
 **Sheet write:** Skipped (no data).
 **CSV append:** Skipped (no data).
+
+---
+## 2026-11-30 (Mon) — Routine Run Failed
+
+**Error:** Proxy policy blocks `www.clarity.ms:443`
+
+```
+HTTP/1.1 403 Forbidden (agent proxy: no rule or network setting allows this host)
+```
+
+**Cause:** The remote execution environment's outbound network policy does not permit connections to `www.clarity.ms`. This is a proxy-level restriction, not a Clarity API or token issue.
+
+**Impact:** All 4 Clarity API calls failed. No data written to sheet or CSV.
+
+**Resolution required:** The user must add `www.clarity.ms` to the allowed hosts in this session's network policy (via the Claude Code web environment settings at https://code.claude.com/docs/en/claude-code-on-the-web).
+
