@@ -1,5 +1,16 @@
 # Clarity API Errors
 
+## 2026-12-02 Wednesday (KL time) — Network policy blocking Clarity
+
+All 4 Clarity API calls to `www.clarity.ms:443` were rejected by the egress proxy with HTTP 403 (policy denial).
+
+- Error: `CONNECT tunnel failed, response 403` — "no rule or network setting allows this host"
+- Token is valid, endpoint is correct — this is a network/proxy policy issue.
+- Sheet write: skipped (no data)
+- CSV append: skipped (no data)
+
+---
+
 ## 2026-10-28 (KL time) — Network policy blocking Clarity
 
 All 4 Clarity API calls to `www.clarity.ms:443` were rejected by the egress proxy with HTTP 403 (policy denial).
